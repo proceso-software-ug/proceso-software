@@ -37,4 +37,4 @@ El archivo README.md es este documento.
 ## Reglas
 
 1. No se publican contraseñas, credenciales ni datos reales de clientes.
-2. El docente tiene acceso de lectura al repositorio.
+2. El docente tiene acceso de lectura al repositorio
